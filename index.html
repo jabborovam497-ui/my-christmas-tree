@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#10251d">
+  <title>My Christmas Tree</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="snow" aria-hidden="true"></div>
+  <main class="app">
+    <header>
+      <div class="eyebrow">A LITTLE HOLIDAY MAGIC</div>
+      <h1>My Christmas Tree</h1>
+      <p class="subtitle" id="subtitle">Do‘stlaring bilan archangni bezat ✨</p>
+    </header>
+
+    <section class="tree-card">
+      <div class="tree-top">✦</div>
+      <div class="theme-label" id="themeLabel">Classic Christmas</div>
+      <div class="tree" id="tree">
+        <div class="tree-layer layer-1"></div>
+        <div class="tree-layer layer-2"></div>
+        <div class="tree-layer layer-3"></div>
+        <div class="trunk"></div>
+        <div class="tree-glow"></div>
+        <div id="decorations"></div>
+      </div>
+      <div class="tree-base"></div>
+      <div class="owner" id="owner">Mening archam</div>
+      <div class="tree-actions">
+        <button class="secondary" id="shareBtn">↗ Havolani ulashish</button>
+        <button class="secondary" id="wishesBtn">♡ Tilaklar</button>
+      </div>
+      <div class="music-row">
+        <span>♫ Yangi yil musiqasi</span>
+        <button class="music-button" id="musicBtn" aria-pressed="false">▶ Musiqani yoqish</button>
+      </div>
+    </section>
+
+    <section class="panel" id="decoratePanel">
+      <div class="section-heading"><h2>Archa dizayni</h2><span class="premium-tag">PREMIUM</span></div>
+      <div class="theme-grid">
+        <button class="theme-choice active" data-theme="classic">🎄<span>Classic</span></button>
+        <button class="theme-choice" data-theme="snow">❄️<span>Snow Queen</span><b>PRO</b></button>
+        <button class="theme-choice" data-theme="gold">✨<span>Golden Luxury</span><b>PRO</b></button>
+        <button class="theme-choice" data-theme="burgundy">🎀<span>Burgundy</span><b>PRO</b></button>
+        <button class="theme-choice" data-theme="frozen">💎<span>Frozen Winter</span><b>PRO</b></button>
+        <button class="theme-choice" data-theme="pink">🌸<span>Pink Christmas</span><b>PRO</b></button>
+      </div>
+      <button class="premium-unlock" id="premiumBtn">✦ Premium dizaynlarni sinab ko‘rish</button>
+      <h2 class="decorate-title">Archaga bezak qo‘sh</h2>
+      <p class="hint">Bezakni tanla, keyin archadagi joyni bos.</p>
+      <div class="decor-grid">
+        <button data-kind="gold-ball">🟡<span>Oltin shar</span></button>
+        <button data-kind="red-ball">🔴<span>Qizil shar</span></button>
+        <button data-kind="silver-ball">⚪<span>Kumush shar</span></button>
+        <button data-kind="star">⭐<span>Yulduz</span></button>
+        <button data-kind="snowflake">❄️<span>Qor</span></button>
+        <button data-kind="bell">🔔<span>Qo‘ng‘iroq</span></button>
+        <button data-kind="bow">🎀<span>Bant</span></button>
+        <button data-kind="light">✨<span>Chiroq</span></button>
+        <button data-kind="crystal" data-premium="true">💎<span>Kristall</span><b>PRO</b></button>
+        <button data-kind="pearl" data-premium="true">🤍<span>Marvarid</span><b>PRO</b></button>
+        <button data-kind="gold-star" data-premium="true">🌟<span>Oltin yulduz</span><b>PRO</b></button>
+        <button data-kind="candy" data-premium="true">🍬<span>Konfet</span><b>PRO</b></button>
+      </div>
+      <div class="status" id="status">Avval bezakni tanlang.</div>
+    </section>
+
+    <section class="panel">
+      <h2>Yaxshi tilak qoldir 💌</h2>
+      <textarea id="wishText" maxlength="180" placeholder="Yangi yil tilagingni yoz..."></textarea>
+      <label class="check"><input type="checkbox" id="anonymous"> Anonim yuborish</label>
+      <button class="gold-button" id="sendWish">Tilakni yuborish</button>
+    </section>
+
+    <section class="panel hidden" id="wishListPanel">
+      <h2>Do‘stlar tilaklari</h2>
+      <div id="wishList"></div>
+    </section>
+    <footer>Made with ✨ and holiday spirit</footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
